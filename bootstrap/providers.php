@@ -9,4 +9,5 @@ return [
     \Modules\Tag\Providers\TagServiceProvider::class,
     AuthorServiceProvider::class,
     BookServiceProvider::class,
+    \Modules\Permission\Providers\PermissionServiceProvider::class,
 ];

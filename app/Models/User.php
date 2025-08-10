@@ -6,6 +6,7 @@ namespace App\Models;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Foundation\Auth\User as Authenticatable;
 use Illuminate\Notifications\Notifiable;
+use Modules\Permission\Models\Group;
 
 class User extends Authenticatable
 {
@@ -47,4 +48,10 @@ class User extends Authenticatable
             'permissions'  => 'array'
         ];
     }
+
+    public  function  groups()
+    {
+        return $this->hasMany(Group::class);
+    }
+
 }
