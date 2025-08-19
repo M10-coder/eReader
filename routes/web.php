@@ -9,4 +9,5 @@ Route::get('/', function () {
 
 Route::get('register/', [\App\Http\Controllers\AuthController::class, 'showRegisterForm'])->name('register');
 Route::post('register/', [\App\Http\Controllers\AuthController::class,'storeUser']);
-Route::get('login', [\App\Http\Controllers\AuthController::class,'showLoginForm'])->name('login');
+Route::get('login/', [\App\Http\Controllers\AuthController::class,'showLoginForm'])->name('login');
+Route::post('login/', [\App\Http\Controllers\AuthController::class,'login'])->name('login');
